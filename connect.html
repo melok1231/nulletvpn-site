@@ -100,6 +100,38 @@
   .footer{margin-top:36px}
   @media(max-width:480px){.wrap{padding:24px 15px 50px}.card{padding:19px;border-radius:18px}.apps,.devs{gap:9px}.app{padding:14px 8px}}
 
+
+/* NulletVPN connection page — Linear-inspired design system */
+:root{--accent:#5e6ad2;--accent2:#828fff;--bg:#010102;--card:#0f1011;--card2:#141516;--text:#f7f8f8;--muted:#8a8f98;--ok:#27a644;--danger:#ef4444;color-scheme:dark}
+html[data-theme="light"]{--accent:#5e6ad2;--accent2:#828fff;--bg:#010102;--card:#0f1011;--card2:#141516;--text:#f7f8f8;--muted:#8a8f98;--ok:#27a644;color-scheme:dark}
+html,body{background:#010102!important;color:#f7f8f8!important}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.015em}
+.wrap{max-width:760px}
+.logo{font-weight:600;letter-spacing:-.7px}.logo b{color:#828fff}
+.topbar .links a{color:#8a8f98}.topbar .links a:hover{color:#f7f8f8}
+.card,.app,.dev{background:#0f1011!important;border:1px solid #23252a!important;border-radius:12px!important;box-shadow:none!important}
+.card{padding:24px;transition:border-color .2s ease}
+.card:hover,.app:hover,.dev:hover{transform:translateY(-1px);border-color:#34343a!important;box-shadow:none!important}
+.card h2{font-weight:600;letter-spacing:-.025em}
+.card h2 .n{background:#5e6ad2;border-radius:7px}
+.app,.dev{background:#141516!important}
+.app.sel,.dev.sel{border-color:#5e6ad2!important;box-shadow:0 0 0 1px #5e6ad2!important}
+.app:before,.dev:before{display:none}
+.app .ico{border-radius:10px;box-shadow:none}
+.app b{font-weight:550}
+.btn{background:#5e6ad2!important;border:1px solid #5e6ad2!important;border-radius:8px!important;box-shadow:none!important;font-weight:550}
+.btn:hover{background:#828fff!important;transform:translateY(-1px);box-shadow:none!important}
+.btn:before{display:none}
+.btn.copy{background:#141516!important;border-color:#34343a!important;color:#f7f8f8!important}
+.btn.copy:hover{border-color:#5e6ad2!important}
+.field,.keybox{background:#141516!important;border:1px solid #34343a!important;border-radius:8px!important;color:#f7f8f8!important}
+.field:focus{outline:2px solid rgba(94,106,210,.5)!important;border-color:#5e6ad2!important}
+.steps li,.hint,.sub,.footer{color:#8a8f98}
+.steps b{color:#f7f8f8}
+.footer a{color:#828fff}
+.theme-btn{background:#0f1011;border:1px solid #23252a;border-radius:8px;color:#f7f8f8}
+@media(max-width:480px){.wrap{padding:20px 14px 44px}.card{padding:19px}}
+
 </style>
 <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("nulletvpn_theme")||"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
 </head>
