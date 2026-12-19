@@ -75,6 +75,31 @@
     .app:hover,.dev:hover,.btn:hover,.card:hover{transform:none;box-shadow:none}
     .app::before,.dev::before,.btn::before{display:none}
   }
+
+  /* Awesome Design refresh — visual styles only */
+  :root{--accent:#7185ff;--accent2:#9b8cff;--bg:#080d1b;--card:#111a30;--card2:#17233d;--text:#eef2ff;--muted:#9aa8ca;--ok:#34d399}
+  html[data-theme="light"]{--accent:#5268e8;--accent2:#8055d8;--bg:#f5f7ff;--card:#fff;--card2:#f0f3ff;--text:#101830;--muted:#5a6a96;--ok:#059669}
+  body{background-image:radial-gradient(ellipse at 50% -15%,rgba(99,102,241,.2),transparent 52%),radial-gradient(ellipse at 100% 60%,rgba(45,212,191,.07),transparent 38%);letter-spacing:-.01em}
+  .wrap{max-width:700px;padding:34px 20px 70px}
+  .topbar{margin-bottom:28px}
+  .logo{font-size:26px;letter-spacing:-.8px}
+  .sub{font-size:15px;margin-bottom:28px}
+  .card{border-color:rgba(148,163,210,.16);border-radius:22px;padding:24px;background:linear-gradient(145deg,var(--card2),var(--card) 68%);box-shadow:0 12px 34px rgba(0,0,0,.1)}
+  .card h2{font-size:17px;letter-spacing:-.25px;margin-bottom:18px}
+  .card h2 .n{width:28px;height:28px;flex-basis:28px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+  .apps,.devs{gap:12px}
+  .app,.dev{border-color:rgba(148,163,210,.16);border-radius:16px;background:var(--card2);padding:18px}
+  .app .ico{width:60px;height:60px;border-radius:17px}
+  .app b{font-size:16px}
+  .dev{font-weight:600;padding:15px 12px}
+  .btn{border-radius:14px;background:linear-gradient(115deg,var(--accent),var(--accent2));padding:15px;font-weight:750}
+  .btn.copy{background:var(--card2);border-color:rgba(148,163,210,.2)}
+  .field{border-radius:13px;border-color:rgba(148,163,210,.2);padding:14px}
+  .keybox{border-radius:12px}
+  .hint{line-height:1.6}
+  .footer{margin-top:36px}
+  @media(max-width:480px){.wrap{padding:24px 15px 50px}.card{padding:19px;border-radius:18px}.apps,.devs{gap:9px}.app{padding:14px 8px}}
+
 </style>
 <script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("nulletvpn_theme")||"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
 </head>
